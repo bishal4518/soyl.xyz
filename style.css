@@ -74,7 +74,7 @@ header.top.home { position: relative; }
   text-shadow: 0 1px 3px rgba(0,0,0,.9), 0 0 12px rgba(0,0,0,.7); }
 .notice-track { display: inline-block; white-space: nowrap; padding-left: 100%; animation: notice-slide 45s linear infinite; will-change: transform; }
 .notice:hover .notice-track { animation-play-state: paused; }
-.notice strong { color: #ffffff; font-weight: 700; }
+.notice strong { color: var(--glow); font-weight: 700; }
 @keyframes notice-slide { from { transform: translateX(0); } to { transform: translateX(-100%); } }
 @media (prefers-reduced-motion: reduce) {
   .notice { padding: 0 20px; text-align: center; }
