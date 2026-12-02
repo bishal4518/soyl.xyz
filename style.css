@@ -70,7 +70,7 @@ header.top .btn.alt { background: rgba(0,0,0,.25); border-color: rgba(255,255,25
 
 /* ---------- Sliding notice (home hero, no background strip) ---------- */
 header.top.home { position: relative; }
-.notice { position: absolute; left: 0; right: 0; bottom: 16px; overflow: hidden; color: #fff; font: .85rem/1.5 var(--sans);
+.notice { position: absolute; left: 0; right: 0; bottom: 16px; overflow: hidden; color: #FF2400; font: .85rem/1.5 var(--sans);
   text-shadow: 0 1px 3px rgba(0,0,0,.9), 0 0 12px rgba(0,0,0,.7); }
 .notice-track { display: inline-block; white-space: nowrap; padding-left: 100%; animation: notice-slide 45s linear infinite; will-change: transform; }
 .notice:hover .notice-track { animation-play-state: paused; }
